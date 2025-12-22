@@ -22,12 +22,12 @@ Make sure your PS5 is using your router for DNS. Go to your PS5's network settin
 
 To turn the block on:
 ```
-./toggle_ps5_updates.sh on
+./ps5_update_block.sh on
 ```
 
 To turn the block off:
 ```
-./toggle_ps5_updates.sh off
+./ps5_update_block.sh off
 ```
 
 ### Web UI
